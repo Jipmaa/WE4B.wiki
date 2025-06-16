@@ -1,5 +1,7 @@
 Bienvenue sur le wiki du projet ! Cette documentation centralise toutes les informations techniques nécessaires pour comprendre, développer et maintenir notre application full-stack Angular/Express.js.
 
+> Ces guides ont été édités avec l'aide de LLMs.
+
 ## 📖 Navigation de la Documentation
 
 - **[Guide de la structure du projet](https://github.com/Jipmaa/WE4B/wiki/Project-Structure-Guide)**: explique l'organisation et les conventions utilisées regardant les fichiers
