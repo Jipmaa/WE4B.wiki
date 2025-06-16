@@ -2,7 +2,7 @@ Bienvenue sur le wiki du projet ! Cette documentation centralise toutes les info
 
 ## 📖 Navigation de la Documentation
 
-- À venir...
+- **[Guide de la structure du projet](https://github.com/Jipmaa/WE4B/wiki/Project-Structure-Guide)**: explique l'organisation et les conventions utilisées regardant les fichiers
 
 ## 🚀 Démarrer le Développement
 
