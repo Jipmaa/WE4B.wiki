@@ -7,6 +7,7 @@ Bienvenue sur le wiki du projet ! Cette documentation centralise toutes les info
 - **[Guide de la structure du projet](https://github.com/Jipmaa/WE4B/wiki/Project-Structure-Guide)**: explique l'organisation et les conventions utilisées regardant les fichiers
 - **[Créer un modèle Mongoose et son interface Angular](https://github.com/Jipmaa/WE4B/wiki/Créer-un-modèle-Mongoose-et-son-interface-Angular)**: explique comment créer un modèle Mongoose et les interfaces Angular associées
 - **[Créer des Routes dans le Serveur Express](https://github.com/Jipmaa/WE4B/wiki/Créer-des-Routes-dans-le-Serveur-Express)**: explique comment créer et organiser les routes API dans notre backend Express.js
+- **[Créer des Services Angular](https://github.com/Jipmaa/WE4B/wiki/Créer-des-Services-Angular)**: explique comment créer des services Angular
 
 ## 🚀 Démarrer le Développement
 
